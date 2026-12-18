@@ -7,6 +7,8 @@
 
 A dark Omarchy theme built for long-session readability (`colors.toml` only) with a 4K animated wallpaper and matching static still.
 
+![Good Night preview](preview.png)
+
 ## Install
 
 ```sh

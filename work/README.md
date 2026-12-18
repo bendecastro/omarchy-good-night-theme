@@ -29,7 +29,7 @@ Write project-specific notes outside the markers; the script keeps them.
 | # | Item | Folder | Waits on | Unblocks | Why | Steps |
 | --- | --- | --- | --- | --- | --- | --- |
 
-- [Ideas](0-ideas.md): 0, last reviewed 2026-12-18
+- [Ideas](0-ideas.md): 1, last reviewed 2026-12-18
 - [Done](3-done/): 0
 - [Dropped](4-dropped/): 0
 <!-- work-index:end -->

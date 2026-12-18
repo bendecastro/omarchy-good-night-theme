@@ -3,7 +3,7 @@
 Date: 2026-12-18
 
 ## Status
-Accepted (palette choice Variant A vs Variant B and rebuilt 4K video pending owner visual sign-off)
+Accepted (Variant B locked by owner 2026-12-18; 4K kiss animation motion upgrade queued as follow-up)
 
 ## Context
 The owner wants a dark Omarchy theme built with Agent Concepts starting from their `7018693-paris-france` palette (improving long-session readability via OKLCH + WCAG 2 analysis, as done in Manicule) paired with a 4K-rebuilt version of their Harley Quinn kiss video wallpaper (`Harley_Quinn_55s.mp4`, previously degraded by a 720p GIF round-trip).
