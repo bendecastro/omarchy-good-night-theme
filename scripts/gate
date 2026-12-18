@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -uo pipefail
+
+cd "$(dirname "$0")/.." || exit 1
+
+failed=()
+stage() {
+  echo "== $1"
+  if "${@:3}"; then
+    return 0
+  else
+    failed+=("$1: $2 (exit $?)")
+    return 1
+  fi
+}
+
+stage json 'colors.toml readability or separation checks failed' node scripts/check-palette.mjs
+stage work-index 'work index check failed; run python3 .bc-agent/scripts/work_index.py' python3 .bc-agent/scripts/work_index.py --check
+
+if [ ${#failed[@]} -gt 0 ]; then
+  echo 'scripts/gate: failed stages:' >&2
+  printf '  %s\n' "${failed[@]}" >&2
+  exit 1
+fi
+echo "scripts/gate: all stages passed"

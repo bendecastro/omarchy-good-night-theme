@@ -1,0 +1,32 @@
+# Good Night — Variant B (Paris-comfortable indigo base + Harley neon accents)
+mode = "dark"
+
+accent = "#e484e8"
+selection = "#2f2c4c"
+muted = "#8085a6"
+
+background = "#151524"
+dark_background = "#10101c"
+darker_background = "#0a0a13"
+lighter_background = "#2a2942"
+
+foreground = "#dce0f5"
+dark_foreground = "#a1a8c9"
+light_foreground = "#e6e9fa"
+bright_foreground = "#f2f4ff"
+
+red = "#f47090"
+yellow = "#f5d376"
+orange = "#f29f6d"
+green = "#8fe0a8"
+cyan = "#69d6ef"
+blue = "#7aa4fc"
+magenta = "#e484e8"
+brown = "#c79072"
+
+bright_red = "#ff96ae"
+bright_yellow = "#ffe59e"
+bright_green = "#b3f0c5"
+bright_cyan = "#99e7fa"
+bright_blue = "#a3c2ff"
+bright_magenta = "#f4abfa"
