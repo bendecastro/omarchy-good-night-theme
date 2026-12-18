@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-313244?style=flat-square&labelColor=1e1e2e)](LICENSE)<br>
 <sub>Built with <a href="https://github.com/bendecastro/agent-concepts"><strong>Agent Concepts</strong></a> — pressure-tested skills for coding agents.</sub>
 
-A dark Omarchy theme built for long-session readability (`colors.toml` only) with a 4K animated wallpaper and matching static still.
+A dark Omarchy theme built for long-session readability (`colors.toml` only) with animated wallpapers and a matching 4K static still.
 
 ![Good Night preview](preview.png)
 
@@ -23,10 +23,11 @@ omarchy theme set "Good Night"
 
 ## Wallpapers
 
-Two 4K (`3840x2160`) backgrounds live in `backgrounds/`:
+Three backgrounds live in `backgrounds/`:
 
-- `1-good-night.mp4` — default animated loop (subtle 4K kiss animation halfway through, audio stripped).
-- `2-good-night.jpg` — static 4K still for cycling or lower power use.
+- `1-good-night.mp4` — default 4K (`3840x2160`) animated loop (subtle kiss animation halfway through, audio stripped).
+- `2-good-night.jpg` — static 4K (`3840x2160`) still for cycling or lower power use.
+- `3-good-night.mp4` — alternate 1080p (`1920x1080`, 30 fps) animated loop (audio-free).
 
 Cycle between them from Omarchy's background switcher (`omarchy-theme-bg-next`).
 
