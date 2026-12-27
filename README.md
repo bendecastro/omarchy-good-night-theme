@@ -5,17 +5,23 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-313244?style=flat-square&labelColor=1e1e2e)](LICENSE)<br>
 <sub>Built with <a href="https://github.com/bendecastro/agent-concepts"><strong>Agent Concepts</strong></a> — pressure-tested skills for coding agents.</sub>
 
-A dark Omarchy theme built for long-session readability (`colors.toml` only) with animated wallpapers and a matching 4K static still.
+She watches you say "one more tweak and then bed" for the fourth time tonight. Then she blows you a kiss.
 
-![Good Night preview](preview.png)
+![Harley Quinn on an Omarchy desktop, with btop, the About window and a suspicious amount of code at 2:47 AM](preview.png)
 
-## Install
+## Wait for it
+
+![Harley leaning into a kiss](docs/images/kiss.webp)
+
+You're deep in some config file, you glance up, and she does *that*. About once a minute, no sound, so nobody else has to know.
+
+## Get it
 
 ```sh
 omarchy theme install https://github.com/bendecastro/omarchy-good-night-theme.git
 ```
 
-Or switch back to it later with:
+Cheated on her with eleven other themes? She'll take you back:
 
 ```sh
 omarchy theme set "Good Night"
@@ -23,20 +29,23 @@ omarchy theme set "Good Night"
 
 ## Wallpapers
 
-Five backgrounds live in `backgrounds/`:
+The kiss is the default. `omarchy-theme-bg-next` takes you to the places she's just left:
 
-- `1-good-night.mp4` — default 4K (`3840x2160`) 30 fps animated loop (one kiss halfway through, audio-free).
-- `2-good-night.jpg` — static 4K (`3840x2160`) still for cycling or lower power use.
-- `3-good-night.mp4` — alternate 1080p (`1920x1080`, 30 fps) animated loop (audio-free).
-- `4-good-night.mp4` — alternate 1080p (`1920x1080`, 30 fps) animated loop (audio-free).
-- `5-good-night.mp4` — alternate 720p (`1280x720`, 50 fps) animated loop (audio-free).
+<table>
+<tr>
+<td width="50%" valign="top"><img src="backgrounds/3-casino.jpg" alt="A dark, empty casino with a pink X painted on the window"><br>She won. Nobody wants to talk about it.</td>
+<td width="50%" valign="top"><img src="backgrounds/4-backstage.jpg" alt="A dressing room with a cracked mirror and a bat that says Good Night"><br>Back in five. Don't touch the bat.</td>
+</tr>
+</table>
 
-Cycle between them from Omarchy's background switcher (`omarchy-theme-bg-next`).
+There's also a Harley who holds still, for when your battery is the one saying good night.
 
-## Readability
+The casino and the dressing room are AI-made. Harley has never tidied a room in her life, so somebody had to.
 
-Every token in `colors.toml` is verified by `scripts/gate` using WCAG 2 contrast and OKLCH perceptual separation checks (`foreground` >= 10:1 on `background`, `foreground` >= 7:1 on `selection`, all ANSI and muted tokens >= 4.5:1 on `background`, and distinct separation between confusable pairs and `bright_*` variants).
+## Yes, you can read it
 
-## License
+Hot pink on dark blue sounds like a headache. It isn't: every colour gets a contrast check, so even your grey comments are still legible at 3 AM, when you'll be wondering what they meant.
 
-Theme configuration and verification scripts are licensed under the MIT License — see [LICENSE](LICENSE). Wallpaper artwork remains the property of its respective copyright holder.
+## Who owns what
+
+Harley belongs to DC, so she isn't mine to give away. The colours and scripts are [MIT](LICENSE): take them, break them, ship them at 2:47 AM.
