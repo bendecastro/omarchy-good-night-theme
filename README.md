@@ -25,7 +25,7 @@ omarchy theme set "Good Night"
 
 Five backgrounds live in `backgrounds/`:
 
-- `1-good-night.mp4` — default 4K (`3840x2160`) animated loop (subtle kiss animation halfway through, audio stripped).
+- `1-good-night.mp4` — default 4K (`3840x2160`) 30 fps animated loop (one kiss halfway through, audio-free).
 - `2-good-night.jpg` — static 4K (`3840x2160`) still for cycling or lower power use.
 - `3-good-night.mp4` — alternate 1080p (`1920x1080`, 30 fps) animated loop (audio-free).
 - `4-good-night.mp4` — alternate 1080p (`1920x1080`, 30 fps) animated loop (audio-free).

@@ -8,4 +8,4 @@ detail. Use these terms in code, issues and docs.
 - **Variant B**: Candidate palette combining a deeper Paris-inspired dark slate base with Harley-inspired neon accents.
 - **OKLCH ΔE**: Perceptual color distance in OKLab/OKLCH space used to verify confusable pairs and `bright_*` separation.
 - **Animated background**: The 4K looping video wallpaper (`backgrounds/1-good-night.mp4`), selected first by Omarchy on install.
-- **Static background**: The untouched 4K still wallpaper (`backgrounds/2-good-night.jpg`) used when cycling backgrounds or running static checks.
+- **Static background**: The 4K still wallpaper (`backgrounds/2-good-night.jpg`), the same resting face as the animated background, used when cycling backgrounds or running static checks.
