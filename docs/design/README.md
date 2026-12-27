@@ -41,7 +41,7 @@ or any case listed under **Stricter ask-cases**; never for taste calls.
 
 <!-- Add one line per page as the project grows: `page.md`: the question it answers. -->
 
-(none yet)
+- [preview-readme-wallpapers.md](preview-readme-wallpapers.md): what should the preview, the README and the wallpapers look and sound like?
 
 ## Checks
 
