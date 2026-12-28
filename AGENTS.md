@@ -32,3 +32,5 @@ architectural runway, check `.bc-agent/conventions/architecture-runway.md` and o
 
 Push commits or close issues only when a rule in the user-owned publish policy
 (`~/.config/agent-concepts/publish.yaml`) authorizes it. No matching rule: ask.
+
+Sequence coordination: managed-v1
