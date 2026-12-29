@@ -16,6 +16,7 @@ The owner wants a dark Omarchy theme built with Agent Concepts starting from the
 - **Amended 2026-12-27 (owner)**: Both 4K wallpapers now share repainted resting lips, so `2-good-night.jpg` is the original JPG with only the lips changed. `1-good-night.mp4` is a 30 fps loop with one 1.9-second whole-face kiss: eyelids and brow lead, lips follow, and lip creases and shine build up gradually. This replaces the lips-only keyframe crossfade.
 - **Amended 2026-12-27 (owner), wallpaper set**: `3-casino.jpg` and `4-backstage.jpg` join the two Harley wallpapers and replace three unrelated videos, so every background belongs to her world. Both are AI-made paintings kept dark, matte and sparse because the first versions looked glossy; the README says they are AI-made. The backstage bat carries the GOOD NIGHT lettering the theme is named after.
 - **Amended 2026-12-28 (owner)**: The owner's reworked casino and backstage paintings replace the first pair. They fix objects that read wrongly (the chair, the stairs, the gloves, oversized props). The casino's blues are toned down to the first version's level so it stays matte.
+- **Amended 2026-12-29 (owner)**: In `3-casino.jpg`, the GOOD NIGHT bat replaces the cup and pins the scarf to the table. The handle extends out of frame and the lettering falls into shadow so the pink X still draws the eye first.
 
 ## Consequences
 All palette changes run through `scripts/check-palette.mjs` in `scripts/gate` alongside `omarchy agent look theme` checks.
